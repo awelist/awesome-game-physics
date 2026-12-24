@@ -125,6 +125,7 @@ Books, tutorials, courses, and educational resources.
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/) — Design patterns relevant to simulation systems.
 - [Catlike Coding Physics Tutorials](https://catlikecoding.com/) — Unity-focused physics tutorials.
 - [LearnOpenGL](https://learnopengl.com/) — Graphics programming tutorials useful for simulation developers.
+- [How EV-LOONG’s AI starts braking before a corner](https://github.com/OakcoderX/evloong-engine-core/blob/main/docs/engine-showcase.md) — JavaScript racing-game speed-envelope walkthrough with a synthetic lap-seam reproduction and no-WebGL example.
 
 ## Communities
 
