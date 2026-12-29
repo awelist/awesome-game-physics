@@ -2,8 +2,6 @@ doc "Awesome Game Physics" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of game physics engines, simulation frameworks, collision detection libraries, educational resources, research papers, and tools for physics-based game development.
   |
   | Game physics powers realistic and interactive virtual worlds by simulating motion, collisions, forces, fluids, soft bodies, destruction, and other physical phenomena. Whether building arcade-style games or highly realistic simulations, game physics is a fundamental discipline in modern game development.
@@ -12,6 +10,7 @@ doc "Awesome Game Physics" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "Physics Engines" {
     | General-purpose physics engines for games and simulations.
     |

@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of game physics engines, simulation frameworks, collision detection libraries, educational resources, research papers, and tools for physics-based game development.
+
+Game physics powers realistic and interactive virtual worlds by simulating motion, collisions, forces, fluids, soft bodies, destruction, and other physical phenomena. Whether building arcade-style games or highly realistic simulations, game physics is a fundamental discipline in modern game development.
+
+This list is intended for game developers, simulation engineers, graphics programmers, researchers, students, technical artists, and anyone interested in real-time physics simulation.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Physics Engines](#physics-engines)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of game physics engines, simulation frameworks, collision detection libraries, educational resources, research papers, and tools for physics-based game development.
-
-Game physics powers realistic and interactive virtual worlds by simulating motion, collisions, forces, fluids, soft bodies, destruction, and other physical phenomena. Whether building arcade-style games or highly realistic simulations, game physics is a fundamental discipline in modern game development.
-
-This list is intended for game developers, simulation engineers, graphics programmers, researchers, students, technical artists, and anyone interested in real-time physics simulation.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Physics Engines
 
