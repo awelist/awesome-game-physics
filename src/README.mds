@@ -1,6 +1,6 @@
 doc "Awesome Game Physics" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of game physics engines, simulation frameworks, collision detection libraries, educational resources, research papers, and tools for physics-based game development.
   |
@@ -8,7 +8,7 @@ doc "Awesome Game Physics" {
   |
   | This list is intended for game developers, simulation engineers, graphics programmers, researchers, students, technical artists, and anyone interested in real-time physics simulation.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Physics Engines" {
@@ -123,16 +123,16 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Game Engines](https://github.com/brandonhimpfen/awesome-game-engines) — Game engines, frameworks, tools, and resources for game development.
-    | - [Awesome Mathematics](https://github.com/brandonhimpfen/awesome-mathematics) — Resources for pure, applied, and computational mathematics.
-    | - [Awesome Computational Mathematics](https://github.com/brandonhimpfen/awesome-computational-mathematics) — Tools, frameworks, and educational resources for computational mathematics.
-    | - [Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics) — Tools, frameworks, libraries, and resources for robotics.
-    | - [Awesome Computer Vision](https://github.com/brandonhimpfen/awesome-computer-vision) — Resources for computer vision and visual computing.
-    | - [Awesome AI](https://github.com/brandonhimpfen/awesome-ai) — Resources, libraries, and tools for artificial intelligence.
-    | - [Awesome Game Development](https://github.com/brandonhimpfen/awesome-game-development) — Tools, frameworks, and resources for game development.
-    | - [Awesome Aerospace Engineering](https://github.com/brandonhimpfen/awesome-aerospace-engineering) — Resources and tools for aerospace engineering and simulation.
-    | - [Awesome Mechanical Engineering](https://github.com/brandonhimpfen/awesome-mechanical-engineering) — Resources and tools for mechanics and simulation.
-    | - [Awesome Physics](https://github.com/brandonhimpfen/awesome-physics) — Resources for physics research and education.
+    | - [Awesome Game Engines](https://github.com/awelist/awesome-game-engines) — Game engines, frameworks, tools, and resources for game development.
+    | - [Awesome Mathematics](https://github.com/awelist/awesome-mathematics) — Resources for pure, applied, and computational mathematics.
+    | - [Awesome Computational Mathematics](https://github.com/awelist/awesome-computational-mathematics) — Tools, frameworks, and educational resources for computational mathematics.
+    | - [Awesome Robotics](https://github.com/awelist/awesome-robotics) — Tools, frameworks, libraries, and resources for robotics.
+    | - [Awesome Computer Vision](https://github.com/awelist/awesome-computer-vision) — Resources for computer vision and visual computing.
+    | - [Awesome AI](https://github.com/awelist/awesome-ai) — Resources, libraries, and tools for artificial intelligence.
+    | - [Awesome Game Development](https://github.com/awelist/awesome-game-development) — Tools, frameworks, and resources for game development.
+    | - [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering) — Resources and tools for aerospace engineering and simulation.
+    | - [Awesome Mechanical Engineering](https://github.com/awelist/awesome-mechanical-engineering) — Resources and tools for mechanics and simulation.
+    | - [Awesome Physics](https://github.com/awelist/awesome-physics) — Resources for physics research and education.
   }
 
   section "Contribute" {
